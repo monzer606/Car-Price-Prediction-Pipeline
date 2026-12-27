@@ -3,6 +3,7 @@
 A Streamlit-based application to extract features and predict used car prices. In this application, I have developed a Pipeline to let anyone train their own multiple Machine Learning models on AutoScout data simultaneously to generate the best price using the best model.
 
 <br>
+<img width="1258" height="649" alt="1" src="https://github.com/user-attachments/assets/514df51c-986b-4eab-a978-290eb4e815be" />
 
 ## There are six filters to predict price in the web app
 
